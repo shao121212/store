@@ -1,0 +1,3306 @@
+{
+    "Frappé de Chocolate": [
+        {
+            "amount": 150,
+            "unit": "ml",
+            "name": "leche"
+        },
+        {
+            "amount": 30,
+            "unit": "g",
+            "name": "chocolate"
+        },
+        {
+            "amount": 15,
+            "unit": "ml",
+            "name": "chocolate líquido"
+        },
+        {
+            "amount": 30,
+            "unit": "g",
+            "name": "crema batida"
+        },
+        {
+            "amount": 15,
+            "unit": "g",
+            "name": "azúcar"
+        }
+    ],
+    "Frappé de Fresa": [
+        {
+            "amount": 150,
+            "unit": "ml",
+            "name": "leche"
+        },
+        {
+            "amount": 80,
+            "unit": "g",
+            "name": "fresa"
+        },
+        {
+            "amount": 15,
+            "unit": "ml",
+            "name": "líquido de fresa"
+        },
+        {
+            "amount": 30,
+            "unit": "g",
+            "name": "crema batida"
+        },
+        {
+            "amount": 15,
+            "unit": "g",
+            "name": "azúcar"
+        }
+    ],
+    "Malteada de Vainilla": [
+        {
+            "amount": 250,
+            "unit": "ml",
+            "name": "leche"
+        },
+        {
+            "amount": 10,
+            "unit": "ml",
+            "name": "vainilla"
+        },
+        {
+            "amount": 30,
+            "unit": "g",
+            "name": "crema batida"
+        },
+        {
+            "amount": 15,
+            "unit": "g",
+            "name": "azúcar"
+        }
+    ],
+    "Malteada de Chocolate": [
+        {
+            "amount": 250,
+            "unit": "ml",
+            "name": "leche"
+        },
+        {
+            "amount": 30,
+            "unit": "g",
+            "name": "chocolate"
+        },
+        {
+            "amount": 15,
+            "unit": "ml",
+            "name": "chocolate líquido"
+        },
+        {
+            "amount": 30,
+            "unit": "g",
+            "name": "crema batida"
+        },
+        {
+            "amount": 15,
+            "unit": "g",
+            "name": "azúcar"
+        }
+    ],
+    "Café Frío de Caramelo": [
+        {
+            "amount": 60,
+            "unit": "ml",
+            "name": "café"
+        },
+        {
+            "amount": 180,
+            "unit": "ml",
+            "name": "leche"
+        },
+        {
+            "amount": 20,
+            "unit": "ml",
+            "name": "caramelo"
+        }
+    ],
+    "Chocolate Caliente": [
+        {
+            "amount": 250,
+            "unit": "ml",
+            "name": "leche"
+        },
+        {
+            "amount": 45,
+            "unit": "g",
+            "name": "chocolate (tablilla)"
+        },
+        {
+            "amount": 2,
+            "unit": "g",
+            "name": "canela en polvo"
+        }
+    ],
+    "Limonada": [
+        {
+            "amount": 250,
+            "unit": "ml",
+            "name": "agua"
+        },
+        {
+            "amount": 40,
+            "unit": "ml",
+            "name": "jugo de fruta (limón)"
+        },
+        {
+            "amount": 20,
+            "unit": "g",
+            "name": "azúcar"
+        }
+    ],
+    "Té Helado de Durazno": [
+        {
+            "amount": 150,
+            "unit": "ml",
+            "name": "té"
+        },
+        {
+            "amount": 100,
+            "unit": "ml",
+            "name": "agua"
+        },
+        {
+            "amount": 60,
+            "unit": "g",
+            "name": "fruta (durazno)"
+        }
+    ],
+    "Smoothie de Mango": [
+        {
+            "amount": 120,
+            "unit": "g",
+            "name": "fruta (mango)"
+        },
+        {
+            "amount": 150,
+            "unit": "ml",
+            "name": "leche"
+        },
+        {
+            "amount": 15,
+            "unit": "g",
+            "name": "azúcar"
+        }
+    ],
+    "Café de Vainilla": [
+        {
+            "amount": 60,
+            "unit": "ml",
+            "name": "café"
+        },
+        {
+            "amount": 120,
+            "unit": "ml",
+            "name": "agua"
+        },
+        {
+            "amount": 60,
+            "unit": "ml",
+            "name": "leche"
+        },
+        {
+            "amount": 10,
+            "unit": "ml",
+            "name": "vainilla"
+        },
+        {
+            "amount": 2,
+            "unit": "g",
+            "name": "canela en polvo"
+        }
+    ],
+    "Pastel de Vainilla con Relleno de Fresa": [
+        {
+            "amount": 250,
+            "unit": "g",
+            "name": "harina"
+        },
+        {
+            "amount": 10,
+            "unit": "g",
+            "name": "polvo para hornear"
+        },
+        {
+            "amount": 150,
+            "unit": "g",
+            "name": "mantequilla"
+        },
+        {
+            "amount": 200,
+            "unit": "g",
+            "name": "azúcar"
+        },
+        {
+            "amount": 150,
+            "unit": "ml",
+            "name": "leche"
+        },
+        {
+            "amount": 10,
+            "unit": "ml",
+            "name": "vainilla"
+        },
+        {
+            "amount": 200,
+            "unit": "ml",
+            "name": "crema de leche"
+        },
+        {
+            "amount": 150,
+            "unit": "g",
+            "name": "fresa"
+        }
+    ],
+    "Pastel de Chocolate con Relleno de Chocolate": [
+        {
+            "amount": 250,
+            "unit": "g",
+            "name": "harina"
+        },
+        {
+            "amount": 60,
+            "unit": "g",
+            "name": "cacao en polvo"
+        },
+        {
+            "amount": 10,
+            "unit": "g",
+            "name": "polvo para hornear"
+        },
+        {
+            "amount": 150,
+            "unit": "g",
+            "name": "mantequilla"
+        },
+        {
+            "amount": 220,
+            "unit": "g",
+            "name": "azúcar"
+        },
+        {
+            "amount": 180,
+            "unit": "ml",
+            "name": "leche"
+        },
+        {
+            "amount": 150,
+            "unit": "g",
+            "name": "chispas de chocolate"
+        },
+        {
+            "amount": 200,
+            "unit": "ml",
+            "name": "crema de leche"
+        },
+        {
+            "amount": 100,
+            "unit": "g",
+            "name": "fresa"
+        }
+    ],
+    "Pastel Tres Leches con Relleno de Durazno": [
+        {
+            "amount": 300,
+            "unit": "g",
+            "name": "harina"
+        },
+        {
+            "amount": 12,
+            "unit": "g",
+            "name": "polvo para hornear"
+        },
+        {
+            "amount": 200,
+            "unit": "g",
+            "name": "azúcar"
+        },
+        {
+            "amount": 250,
+            "unit": "ml",
+            "name": "leche evaporada"
+        },
+        {
+            "amount": 250,
+            "unit": "ml",
+            "name": "leche condensada"
+        },
+        {
+            "amount": 250,
+            "unit": "ml",
+            "name": "crema de leche"
+        },
+        {
+            "amount": 10,
+            "unit": "ml",
+            "name": "vainilla"
+        },
+        {
+            "amount": 200,
+            "unit": "g",
+            "name": "fruta (durazno)"
+        },
+        {
+            "amount": 5,
+            "unit": "pz",
+            "name": "huevo"
+        }
+    ],
+    "Pastel Red Velvet con Relleno de Frutos Rojos": [
+        {
+            "amount": 250,
+            "unit": "g",
+            "name": "harina"
+        },
+        {
+            "amount": 20,
+            "unit": "g",
+            "name": "cacao en polvo"
+        },
+        {
+            "amount": 10,
+            "unit": "g",
+            "name": "polvo para hornear"
+        },
+        {
+            "amount": 120,
+            "unit": "g",
+            "name": "mantequilla"
+        },
+        {
+            "amount": 220,
+            "unit": "g",
+            "name": "azúcar"
+        },
+        {
+            "amount": 200,
+            "unit": "ml",
+            "name": "leche"
+        },
+        {
+            "amount": 200,
+            "unit": "g",
+            "name": "queso crema"
+        },
+        {
+            "amount": 150,
+            "unit": "ml",
+            "name": "crema de leche"
+        },
+        {
+            "amount": 200,
+            "unit": "g",
+            "name": "frutos rojos"
+        },
+        {
+            "amount": 3,
+            "unit": "pz",
+            "name": "huevo"
+        }
+    ],
+    "Pastel de Vainilla (Unicornio) con Relleno de Durazno": [
+        {
+            "amount": 350,
+            "unit": "g",
+            "name": "harina"
+        },
+        {
+            "amount": 15,
+            "unit": "g",
+            "name": "polvo para hornear"
+        },
+        {
+            "amount": 200,
+            "unit": "g",
+            "name": "mantequilla"
+        },
+        {
+            "amount": 280,
+            "unit": "g",
+            "name": "azúcar"
+        },
+        {
+            "amount": 200,
+            "unit": "ml",
+            "name": "leche"
+        },
+        {
+            "amount": 15,
+            "unit": "ml",
+            "name": "vainilla"
+        },
+        {
+            "amount": 300,
+            "unit": "ml",
+            "name": "crema de leche"
+        },
+        {
+            "amount": 200,
+            "unit": "g",
+            "name": "fruta (durazno)"
+        },
+        {
+            "amount": 4,
+            "unit": "pz",
+            "name": "huevo"
+        }
+    ],
+    "Pastel de Chocolate (Dinosaurios) con Relleno de Queso Crema": [
+        {
+            "amount": 300,
+            "unit": "g",
+            "name": "harina"
+        },
+        {
+            "amount": 70,
+            "unit": "g",
+            "name": "cacao en polvo"
+        },
+        {
+            "amount": 12,
+            "unit": "g",
+            "name": "polvo para hornear"
+        },
+        {
+            "amount": 180,
+            "unit": "g",
+            "name": "mantequilla"
+        },
+        {
+            "amount": 250,
+            "unit": "g",
+            "name": "azúcar"
+        },
+        {
+            "amount": 200,
+            "unit": "ml",
+            "name": "leche"
+        },
+        {
+            "amount": 250,
+            "unit": "g",
+            "name": "queso crema"
+        },
+        {
+            "amount": 150,
+            "unit": "ml",
+            "name": "crema de leche"
+        },
+        {
+            "amount": 100,
+            "unit": "g",
+            "name": "nueces"
+        },
+        {
+            "amount": 4,
+            "unit": "pz",
+            "name": "huevo"
+        }
+    ],
+    "Pastel de Zanahoria con Relleno de Fresa": [
+        {
+            "amount": 280,
+            "unit": "g",
+            "name": "harina"
+        },
+        {
+            "amount": 12,
+            "unit": "g",
+            "name": "polvo para hornear"
+        },
+        {
+            "amount": 150,
+            "unit": "g",
+            "name": "mantequilla"
+        },
+        {
+            "amount": 220,
+            "unit": "g",
+            "name": "azúcar"
+        },
+        {
+            "amount": 250,
+            "unit": "g",
+            "name": "zanahoria"
+        },
+        {
+            "amount": 10,
+            "unit": "g",
+            "name": "canela en polvo"
+        },
+        {
+            "amount": 80,
+            "unit": "g",
+            "name": "nueces"
+        },
+        {
+            "amount": 200,
+            "unit": "ml",
+            "name": "crema de leche"
+        },
+        {
+            "amount": 150,
+            "unit": "g",
+            "name": "fresa"
+        },
+        {
+            "amount": 4,
+            "unit": "pz",
+            "name": "huevo"
+        }
+    ],
+    "Pastel de Chocolate (Cumpleaños) con Relleno de Chocolate": [
+        {
+            "amount": 300,
+            "unit": "g",
+            "name": "harina"
+        },
+        {
+            "amount": 70,
+            "unit": "g",
+            "name": "cacao en polvo"
+        },
+        {
+            "amount": 12,
+            "unit": "g",
+            "name": "polvo para hornear"
+        },
+        {
+            "amount": 180,
+            "unit": "g",
+            "name": "mantequilla"
+        },
+        {
+            "amount": 250,
+            "unit": "g",
+            "name": "azúcar"
+        },
+        {
+            "amount": 200,
+            "unit": "ml",
+            "name": "leche"
+        },
+        {
+            "amount": 200,
+            "unit": "g",
+            "name": "chispas de chocolate"
+        },
+        {
+            "amount": 250,
+            "unit": "ml",
+            "name": "crema de leche"
+        },
+        {
+            "amount": 4,
+            "unit": "pz",
+            "name": "huevo"
+        }
+    ],
+    "Pastel de Vainilla (Princesa) con Relleno de Queso Crema": [
+        {
+            "amount": 300,
+            "unit": "g",
+            "name": "harina"
+        },
+        {
+            "amount": 12,
+            "unit": "g",
+            "name": "polvo para hornear"
+        },
+        {
+            "amount": 180,
+            "unit": "g",
+            "name": "mantequilla"
+        },
+        {
+            "amount": 240,
+            "unit": "g",
+            "name": "azúcar"
+        },
+        {
+            "amount": 180,
+            "unit": "ml",
+            "name": "leche"
+        },
+        {
+            "amount": 15,
+            "unit": "ml",
+            "name": "vainilla"
+        },
+        {
+            "amount": 250,
+            "unit": "g",
+            "name": "queso crema"
+        },
+        {
+            "amount": 250,
+            "unit": "ml",
+            "name": "crema de leche"
+        },
+        {
+            "amount": 4,
+            "unit": "pz",
+            "name": "huevo"
+        }
+    ],
+    "Pastel de Limón con Relleno de Cajeta": [
+        {
+            "amount": 400,
+            "unit": "g",
+            "name": "harina"
+        },
+        {
+            "amount": 15,
+            "unit": "g",
+            "name": "polvo para hornear"
+        },
+        {
+            "amount": 220,
+            "unit": "g",
+            "name": "mantequilla"
+        },
+        {
+            "amount": 300,
+            "unit": "g",
+            "name": "azúcar"
+        },
+        {
+            "amount": 250,
+            "unit": "ml",
+            "name": "leche"
+        },
+        {
+            "amount": 100,
+            "unit": "g",
+            "name": "limón"
+        },
+        {
+            "amount": 250,
+            "unit": "ml",
+            "name": "leche condensada (caramelizada para cajeta)"
+        },
+        {
+            "amount": 300,
+            "unit": "ml",
+            "name": "crema de leche"
+        },
+        {
+            "amount": 5,
+            "unit": "pz",
+            "name": "huevo"
+        }
+    ],
+    "Pastel Moka con Relleno de Cajeta": [
+        {
+            "amount": 250,
+            "unit": "g",
+            "name": "harina"
+        },
+        {
+            "amount": 40,
+            "unit": "g",
+            "name": "cacao en polvo"
+        },
+        {
+            "amount": 10,
+            "unit": "g",
+            "name": "polvo para hornear"
+        },
+        {
+            "amount": 150,
+            "unit": "g",
+            "name": "mantequilla"
+        },
+        {
+            "amount": 200,
+            "unit": "g",
+            "name": "azúcar"
+        },
+        {
+            "amount": 150,
+            "unit": "ml",
+            "name": "leche"
+        },
+        {
+            "amount": 60,
+            "unit": "ml",
+            "name": "café"
+        },
+        {
+            "amount": 250,
+            "unit": "ml",
+            "name": "leche condensada (caramelizada para cajeta)"
+        },
+        {
+            "amount": 200,
+            "unit": "ml",
+            "name": "crema de leche"
+        },
+        {
+            "amount": 3,
+            "unit": "pz",
+            "name": "huevo"
+        }
+    ],
+    "Pastel Choco-Vainilla Drip con Relleno de Chocofresa": [
+        {
+            "amount": 280,
+            "unit": "g",
+            "name": "harina"
+        },
+        {
+            "amount": 30,
+            "unit": "g",
+            "name": "cacao en polvo"
+        },
+        {
+            "amount": 12,
+            "unit": "g",
+            "name": "polvo para hornear"
+        },
+        {
+            "amount": 160,
+            "unit": "g",
+            "name": "mantequilla"
+        },
+        {
+            "amount": 220,
+            "unit": "g",
+            "name": "azúcar"
+        },
+        {
+            "amount": 180,
+            "unit": "ml",
+            "name": "leche"
+        },
+        {
+            "amount": 10,
+            "unit": "ml",
+            "name": "vainilla"
+        },
+        {
+            "amount": 30,
+            "unit": "g",
+            "name": "chocolate"
+        },
+        {
+            "amount": 15,
+            "unit": "ml",
+            "name": "chocolate líquido"
+        },
+        {
+            "amount": 100,
+            "unit": "g",
+            "name": "fresa"
+        },
+        {
+            "amount": 250,
+            "unit": "ml",
+            "name": "crema de leche"
+        },
+        {
+            "amount": 4,
+            "unit": "pz",
+            "name": "huevo"
+        }
+    ],
+    "Pay de Limón con Relleno de Limón": [
+        {
+            "amount": 250,
+            "unit": "g",
+            "name": "harina"
+        },
+        {
+            "amount": 10,
+            "unit": "g",
+            "name": "polvo para hornear"
+        },
+        {
+            "amount": 150,
+            "unit": "g",
+            "name": "mantequilla"
+        },
+        {
+            "amount": 200,
+            "unit": "g",
+            "name": "azúcar"
+        },
+        {
+            "amount": 150,
+            "unit": "ml",
+            "name": "leche"
+        },
+        {
+            "amount": 100,
+            "unit": "g",
+            "name": "fruta (limón)"
+        },
+        {
+            "amount": 200,
+            "unit": "ml",
+            "name": "crema de leche"
+        },
+        {
+            "amount": 15,
+            "unit": "g",
+            "name": "merengue"
+        }
+    ],
+    "Pay de Manzana con Relleno de Manzana": [
+        {
+            "amount": 250,
+            "unit": "g",
+            "name": "harina"
+        },
+        {
+            "amount": 10,
+            "unit": "g",
+            "name": "polvo para hornear"
+        },
+        {
+            "amount": 150,
+            "unit": "g",
+            "name": "mantequilla"
+        },
+        {
+            "amount": 200,
+            "unit": "g",
+            "name": "azúcar"
+        },
+        {
+            "amount": 150,
+            "unit": "ml",
+            "name": "leche"
+        },
+        {
+            "amount": 150,
+            "unit": "g",
+            "name": "manzana"
+        },
+        {
+            "amount": 2,
+            "unit": "g",
+            "name": "canela en polvo"
+        },
+        {
+            "amount": 200,
+            "unit": "ml",
+            "name": "crema de leche"
+        }
+    ],
+    "Pay de Queso con Relleno de Queso Crema": [
+        {
+            "amount": 250,
+            "unit": "g",
+            "name": "harina"
+        },
+        {
+            "amount": 10,
+            "unit": "g",
+            "name": "polvo para hornear"
+        },
+        {
+            "amount": 150,
+            "unit": "g",
+            "name": "mantequilla"
+        },
+        {
+            "amount": 200,
+            "unit": "g",
+            "name": "azúcar"
+        },
+        {
+            "amount": 150,
+            "unit": "ml",
+            "name": "leche"
+        },
+        {
+            "amount": 250,
+            "unit": "g",
+            "name": "queso crema"
+        },
+        {
+            "amount": 150,
+            "unit": "g",
+            "name": "fresa"
+        },
+        {
+            "amount": 200,
+            "unit": "ml",
+            "name": "crema de leche"
+        }
+    ],
+    "Pay de Chocolate con Relleno de Chocolate": [
+        {
+            "amount": 250,
+            "unit": "g",
+            "name": "harina"
+        },
+        {
+            "amount": 50,
+            "unit": "g",
+            "name": "cacao en polvo"
+        },
+        {
+            "amount": 10,
+            "unit": "g",
+            "name": "polvo para hornear"
+        },
+        {
+            "amount": 150,
+            "unit": "g",
+            "name": "mantequilla"
+        },
+        {
+            "amount": 210,
+            "unit": "g",
+            "name": "azúcar"
+        },
+        {
+            "amount": 160,
+            "unit": "ml",
+            "name": "leche"
+        },
+        {
+            "amount": 100,
+            "unit": "g",
+            "name": "chispas de chocolate"
+        },
+        {
+            "amount": 30,
+            "unit": "g",
+            "name": "chocolate"
+        },
+        {
+            "amount": 200,
+            "unit": "ml",
+            "name": "crema de leche"
+        },
+        {
+            "amount": 3,
+            "unit": "pz",
+            "name": "huevo"
+        }
+    ],
+    "Pay de Fresa con Relleno de Fresa": [
+        {
+            "amount": 250,
+            "unit": "g",
+            "name": "harina"
+        },
+        {
+            "amount": 10,
+            "unit": "g",
+            "name": "polvo para hornear"
+        },
+        {
+            "amount": 150,
+            "unit": "g",
+            "name": "mantequilla"
+        },
+        {
+            "amount": 200,
+            "unit": "g",
+            "name": "azúcar"
+        },
+        {
+            "amount": 150,
+            "unit": "ml",
+            "name": "leche"
+        },
+        {
+            "amount": 150,
+            "unit": "g",
+            "name": "fresa"
+        },
+        {
+            "amount": 15,
+            "unit": "ml",
+            "name": "líquido de fresa"
+        },
+        {
+            "amount": 200,
+            "unit": "ml",
+            "name": "crema de leche"
+        },
+        {
+            "amount": 3,
+            "unit": "pz",
+            "name": "huevo"
+        }
+    ],
+    "Pay de Mango con Relleno de Mango": [
+        {
+            "amount": 250,
+            "unit": "g",
+            "name": "harina"
+        },
+        {
+            "amount": 10,
+            "unit": "g",
+            "name": "polvo para hornear"
+        },
+        {
+            "amount": 150,
+            "unit": "g",
+            "name": "mantequilla"
+        },
+        {
+            "amount": 200,
+            "unit": "g",
+            "name": "en azúcar"
+        },
+        {
+            "amount": 150,
+            "unit": "ml",
+            "name": "leche"
+        },
+        {
+            "amount": 150,
+            "unit": "g",
+            "name": "fruta (mango)"
+        },
+        {
+            "amount": 200,
+            "unit": "ml",
+            "name": "crema de leche"
+        },
+        {
+            "amount": 3,
+            "unit": "pz",
+            "name": "huevo"
+        }
+    ],
+    "Pay de Oreo con Relleno de Oreo": [
+        {
+            "amount": 250,
+            "unit": "g",
+            "name": "harina"
+        },
+        {
+            "amount": 30,
+            "unit": "g",
+            "name": "cacao en polvo"
+        },
+        {
+            "amount": 10,
+            "unit": "g",
+            "name": "polvo para hornear"
+        },
+        {
+            "amount": 150,
+            "unit": "g",
+            "name": "mantequilla"
+        },
+        {
+            "amount": 200,
+            "unit": "g",
+            "name": "azúcar"
+        },
+        {
+            "amount": 160,
+            "unit": "ml",
+            "name": "leche"
+        },
+        {
+            "amount": 100,
+            "unit": "g",
+            "name": "galleta Oreo"
+        },
+        {
+            "amount": 100,
+            "unit": "g",
+            "name": "chispas de chocolate"
+        },
+        {
+            "amount": 200,
+            "unit": "ml",
+            "name": "crema de leche"
+        },
+        {
+            "amount": 3,
+            "unit": "pz",
+            "name": "huevo"
+        }
+    ],
+    "Pay de Cajeta con Relleno de Cajeta": [
+        {
+            "amount": 250,
+            "unit": "g",
+            "name": "harina"
+        },
+        {
+            "amount": 10,
+            "unit": "g",
+            "name": "polvo para hornear"
+        },
+        {
+            "amount": 150,
+            "unit": "g",
+            "name": "mantequilla"
+        },
+        {
+            "amount": 180,
+            "unit": "g",
+            "name": "azúcar"
+        },
+        {
+            "amount": 150,
+            "unit": "ml",
+            "name": "leche"
+        },
+        {
+            "amount": 250,
+            "unit": "ml",
+            "name": "leche condensada (caramelizada para cajeta)"
+        },
+        {
+            "amount": 80,
+            "unit": "g",
+            "name": "nueces"
+        },
+        {
+            "amount": 200,
+            "unit": "ml",
+            "name": "crema de leche"
+        },
+        {
+            "amount": 3,
+            "unit": "pz",
+            "name": "huevo"
+        }
+    ],
+    "Pay de Coco con Relleno de Coco": [
+        {
+            "amount": 250,
+            "unit": "g",
+            "name": "harina"
+        },
+        {
+            "amount": 10,
+            "unit": "g",
+            "name": "polvo para hornear"
+        },
+        {
+            "amount": 150,
+            "unit": "g",
+            "name": "mantequilla"
+        },
+        {
+            "amount": 200,
+            "unit": "g",
+            "name": "azúcar"
+        },
+        {
+            "amount": 150,
+            "unit": "ml",
+            "name": "leche"
+        },
+        {
+            "amount": 100,
+            "unit": "g",
+            "name": "coco rallado"
+        },
+        {
+            "amount": 10,
+            "unit": "ml",
+            "name": "vainilla"
+        },
+        {
+            "amount": 200,
+            "unit": "ml",
+            "name": "crema de leche"
+        },
+        {
+            "amount": 3,
+            "unit": "pz",
+            "name": "huevo"
+        }
+    ],
+    "Pay de Durazno con Relleno de Durazno": [
+        {
+            "amount": 250,
+            "unit": "g",
+            "name": "harina"
+        },
+        {
+            "amount": 10,
+            "unit": "g",
+            "name": "polvo para hornear"
+        },
+        {
+            "amount": 150,
+            "unit": "g",
+            "name": "mantequilla"
+        },
+        {
+            "amount": 200,
+            "unit": "g",
+            "name": "azúcar"
+        },
+        {
+            "amount": 150,
+            "unit": "ml",
+            "name": "leche"
+        },
+        {
+            "amount": 150,
+            "unit": "g",
+            "name": "fruta (durazno)"
+        },
+        {
+            "amount": 100,
+            "unit": "g",
+            "name": "durazno en almíbar"
+        },
+        {
+            "amount": 200,
+            "unit": "ml",
+            "name": "crema de leche"
+        },
+        {
+            "amount": 3,
+            "unit": "pz",
+            "name": "huevo"
+        }
+    ],
+    "Pan de Vainilla con Relleno de Crema": [
+        {
+            "amount": 250,
+            "unit": "g",
+            "name": "harina"
+        },
+        {
+            "amount": 10,
+            "unit": "g",
+            "name": "polvo para hornear"
+        },
+        {
+            "amount": 2,
+            "unit": "g",
+            "name": "sal"
+        },
+        {
+            "amount": 100,
+            "unit": "g",
+            "name": "mantequilla"
+        },
+        {
+            "amount": 150,
+            "unit": "g",
+            "name": "azúcar"
+        },
+        {
+            "amount": 120,
+            "unit": "ml",
+            "name": "leche"
+        },
+        {
+            "amount": 10,
+            "unit": "ml",
+            "name": "vainilla"
+        },
+        {
+            "amount": 150,
+            "unit": "ml",
+            "name": "crema de leche"
+        },
+        {
+            "amount": 2,
+            "unit": "pz",
+            "name": "huevo"
+        }
+    ],
+    "Pan de Chocolate Trenzado con Relleno de Chocolate": [
+        {
+            "amount": 250,
+            "unit": "g",
+            "name": "harina"
+        },
+        {
+            "amount": 40,
+            "unit": "g",
+            "name": "cacao en polvo"
+        },
+        {
+            "amount": 10,
+            "unit": "g",
+            "name": "polvo para hornear"
+        },
+        {
+            "amount": 2,
+            "unit": "g",
+            "name": "sal"
+        },
+        {
+            "amount": 100,
+            "unit": "g",
+            "name": "mantequilla"
+        },
+        {
+            "amount": 160,
+            "unit": "g",
+            "name": "azúcar"
+        },
+        {
+            "amount": 130,
+            "unit": "ml",
+            "name": "leche"
+        },
+        {
+            "amount": 30,
+            "unit": "g",
+            "name": "chocolate"
+        },
+        {
+            "amount": 80,
+            "unit": "g",
+            "name": "chispas de chocolate"
+        },
+        {
+            "amount": 2,
+            "unit": "pz",
+            "name": "huevo"
+        }
+    ],
+    "Pan de Canela Espiral con Relleno de Canela": [
+        {
+            "amount": 250,
+            "unit": "g",
+            "name": "harina"
+        },
+        {
+            "amount": 10,
+            "unit": "g",
+            "name": "polvo para hornear"
+        },
+        {
+            "amount": 2,
+            "unit": "g",
+            "name": "sal"
+        },
+        {
+            "amount": 100,
+            "unit": "g",
+            "name": "mantequilla"
+        },
+        {
+            "amount": 140,
+            "unit": "g",
+            "name": "azúcar"
+        },
+        {
+            "amount": 120,
+            "unit": "ml",
+            "name": "leche"
+        },
+        {
+            "amount": 15,
+            "unit": "g",
+            "name": "canela en polvo"
+        },
+        {
+            "amount": 50,
+            "unit": "g",
+            "name": "azúcar glass"
+        },
+        {
+            "amount": 2,
+            "unit": "pz",
+            "name": "huevo"
+        }
+    ],
+    "Pan de Nuez Rústico con Relleno de Nuez": [
+        {
+            "amount": 250,
+            "unit": "g",
+            "name": "harina"
+        },
+        {
+            "amount": 10,
+            "unit": "g",
+            "name": "polvo para hornear"
+        },
+        {
+            "amount": 2,
+            "unit": "g",
+            "name": "sal"
+        },
+        {
+            "amount": 100,
+            "unit": "g",
+            "name": "mantequilla"
+        },
+        {
+            "amount": 140,
+            "unit": "g",
+            "name": "azúcar"
+        },
+        {
+            "amount": 120,
+            "unit": "ml",
+            "name": "leche"
+        },
+        {
+            "amount": 120,
+            "unit": "g",
+            "name": "nueces"
+        },
+        {
+            "amount": 2,
+            "unit": "pz",
+            "name": "huevo"
+        }
+    ],
+    "Pan de Leche con Relleno de Crema": [
+        {
+            "amount": 250,
+            "unit": "g",
+            "name": "harina"
+        },
+        {
+            "amount": 10,
+            "unit": "g",
+            "name": "polvo para hornear"
+        },
+        {
+            "amount": 2,
+            "unit": "g",
+            "name": "sal"
+        },
+        {
+            "amount": 100,
+            "unit": "g",
+            "name": "mantequilla"
+        },
+        {
+            "amount": 130,
+            "unit": "g",
+            "name": "azúcar"
+        },
+        {
+            "amount": 150,
+            "unit": "ml",
+            "name": "leche"
+        },
+        {
+            "amount": 150,
+            "unit": "ml",
+            "name": "crema de leche"
+        },
+        {
+            "amount": 30,
+            "unit": "g",
+            "name": "azúcar glass"
+        },
+        {
+            "amount": 2,
+            "unit": "pz",
+            "name": "huevo"
+        }
+    ],
+    "Pan de Coco con Relleno de Coco": [
+        {
+            "amount": 250,
+            "unit": "g",
+            "name": "harina"
+        },
+        {
+            "amount": 10,
+            "unit": "g",
+            "name": "polvo para hornear"
+        },
+        {
+            "amount": 2,
+            "unit": "g",
+            "name": "sal"
+        },
+        {
+            "amount": 100,
+            "unit": "g",
+            "name": "mantequilla"
+        },
+        {
+            "amount": 140,
+            "unit": "g",
+            "name": "azúcar"
+        },
+        {
+            "amount": 120,
+            "unit": "ml",
+            "name": "leche"
+        },
+        {
+            "amount": 120,
+            "unit": "g",
+            "name": "coco rallado"
+        },
+        {
+            "amount": 2,
+            "unit": "pz",
+            "name": "huevo"
+        }
+    ],
+    "Pan de Chocolate con Relleno de Nutella": [
+        {
+            "amount": 250,
+            "unit": "g",
+            "name": "harina"
+        },
+        {
+            "amount": 40,
+            "unit": "g",
+            "name": "cacao en polvo"
+        },
+        {
+            "amount": 10,
+            "unit": "g",
+            "name": "polvo para hornear"
+        },
+        {
+            "amount": 2,
+            "unit": "g",
+            "name": "sal"
+        },
+        {
+            "amount": 100,
+            "unit": "g",
+            "name": "mantequilla"
+        },
+        {
+            "amount": 150,
+            "unit": "g",
+            "name": "azúcar"
+        },
+        {
+            "amount": 130,
+            "unit": "ml",
+            "name": "leche"
+        },
+        {
+            "amount": 100,
+            "unit": "g",
+            "name": "crema de avellana"
+        },
+        {
+            "amount": 60,
+            "unit": "g",
+            "name": "chispas de chocolate"
+        },
+        {
+            "amount": 2,
+            "unit": "pz",
+            "name": "huevo"
+        }
+    ],
+    "Pan de Fresa Glaseado con Relleno de Fresa": [
+        {
+            "amount": 250,
+            "unit": "g",
+            "name": "harina"
+        },
+        {
+            "amount": 10,
+            "unit": "g",
+            "name": "polvo para hornear"
+        },
+        {
+            "amount": 2,
+            "unit": "g",
+            "name": "sal"
+        },
+        {
+            "amount": 100,
+            "unit": "g",
+            "name": "mantequilla"
+        },
+        {
+            "amount": 140,
+            "unit": "g",
+            "name": "azúcar"
+        },
+        {
+            "amount": 120,
+            "unit": "ml",
+            "name": "leche"
+        },
+        {
+            "amount": 150,
+            "unit": "g",
+            "name": "fresa"
+        },
+        {
+            "amount": 15,
+            "unit": "ml",
+            "name": "líquido de fresa"
+        },
+        {
+            "amount": 40,
+            "unit": "g",
+            "name": "azúcar glass"
+        },
+        {
+            "amount": 2,
+            "unit": "pz",
+            "name": "huevo"
+        }
+    ],
+    "Pan de Elote Casero": [
+        {
+            "amount": 150,
+            "unit": "g",
+            "name": "harina"
+        },
+        {
+            "amount": 10,
+            "unit": "g",
+            "name": "polvo para hornear"
+        },
+        {
+            "amount": 2,
+            "unit": "g",
+            "name": "sal"
+        },
+        {
+            "amount": 120,
+            "unit": "g",
+            "name": "mantequilla"
+        },
+        {
+            "amount": 150,
+            "unit": "g",
+            "name": "azúcar"
+        },
+        {
+            "amount": 100,
+            "unit": "ml",
+            "name": "leche condensada"
+        },
+        {
+            "amount": 250,
+            "unit": "g",
+            "name": "elote"
+        },
+        {
+            "amount": 3,
+            "unit": "pz",
+            "name": "huevo"
+        }
+    ],
+    "Pan de Plátano Rústico": [
+        {
+            "amount": 250,
+            "unit": "g",
+            "name": "harina"
+        },
+        {
+            "amount": 10,
+            "unit": "g",
+            "name": "polvo para hornear"
+        },
+        {
+            "amount": 2,
+            "unit": "g",
+            "name": "sal"
+        },
+        {
+            "amount": 100,
+            "unit": "g",
+            "name": "mantequilla"
+        },
+        {
+            "amount": 130,
+            "unit": "g",
+            "name": "azúcar"
+        },
+        {
+            "amount": 80,
+            "unit": "ml",
+            "name": "leche"
+        },
+        {
+            "amount": 200,
+            "unit": "g",
+            "name": "plátano"
+        },
+        {
+            "amount": 80,
+            "unit": "g",
+            "name": "nueces"
+        },
+        {
+            "amount": 2,
+            "unit": "pz",
+            "name": "huevo"
+        }
+    ],
+    "Dona de Chocolate Glaseada con Relleno de Chocolate": [
+        {
+            "amount": 250,
+            "unit": "g",
+            "name": "harina"
+        },
+        {
+            "amount": 40,
+            "unit": "g",
+            "name": "cacao en polvo"
+        },
+        {
+            "amount": 10,
+            "unit": "g",
+            "name": "polvo para hornear"
+        },
+        {
+            "amount": 2,
+            "unit": "g",
+            "name": "bicarbonato de sodio"
+        },
+        {
+            "amount": 2,
+            "unit": "g",
+            "name": "sal"
+        },
+        {
+            "amount": 80,
+            "unit": "g",
+            "name": "azúcar"
+        },
+        {
+            "amount": 120,
+            "unit": "ml",
+            "name": "leche"
+        },
+        {
+            "amount": 40,
+            "unit": "g",
+            "name": "mantequilla"
+        },
+        {
+            "amount": 300,
+            "unit": "ml",
+            "name": "aceite"
+        },
+        {
+            "amount": 40,
+            "unit": "g",
+            "name": "azúcar glass"
+        },
+        {
+            "amount": 30,
+            "unit": "g",
+            "name": "chocolate"
+        },
+        {
+            "amount": 20,
+            "unit": "g",
+            "name": "chispas de chocolate"
+        },
+        {
+            "amount": 15,
+            "unit": "ml",
+            "name": "chocolate líquido"
+        },
+        {
+            "amount": 1,
+            "unit": "pz",
+            "name": "huevo"
+        }
+    ],
+    "Dona de Vainilla Decorada con Relleno de Vainilla": [
+        {
+            "amount": 250,
+            "unit": "g",
+            "name": "harina"
+        },
+        {
+            "amount": 10,
+            "unit": "g",
+            "name": "polvo para hornear"
+        },
+        {
+            "amount": 2,
+            "unit": "g",
+            "name": "bicarbonato de sodio"
+        },
+        {
+            "amount": 2,
+            "unit": "g",
+            "name": "sal"
+        },
+        {
+            "amount": 80,
+            "unit": "g",
+            "name": "azúcar"
+        },
+        {
+            "amount": 120,
+            "unit": "ml",
+            "name": "leche"
+        },
+        {
+            "amount": 40,
+            "unit": "g",
+            "name": "mantequilla"
+        },
+        {
+            "amount": 10,
+            "unit": "ml",
+            "name": "vainilla"
+        },
+        {
+            "amount": 300,
+            "unit": "ml",
+            "name": "aceite"
+        },
+        {
+            "amount": 100,
+            "unit": "ml",
+            "name": "crema de leche"
+        },
+        {
+            "amount": 40,
+            "unit": "g",
+            "name": "azúcar glass"
+        },
+        {
+            "amount": 15,
+            "unit": "g",
+            "name": "sprinkles"
+        },
+        {
+            "amount": 1,
+            "unit": "pz",
+            "name": "huevo"
+        }
+    ],
+    "Dona de Fresa Rosa con Relleno de Fresa": [
+        {
+            "amount": 250,
+            "unit": "g",
+            "name": "harina"
+        },
+        {
+            "amount": 10,
+            "unit": "g",
+            "name": "polvo para hornear"
+        },
+        {
+            "amount": 2,
+            "unit": "g",
+            "name": "bicarbonato de sodio"
+        },
+        {
+            "amount": 2,
+            "unit": "g",
+            "name": "sal"
+        },
+        {
+            "amount": 80,
+            "unit": "g",
+            "name": "azúcar"
+        },
+        {
+            "amount": 120,
+            "unit": "ml",
+            "name": "leche"
+        },
+        {
+            "amount": 40,
+            "unit": "g",
+            "name": "mantequilla"
+        },
+        {
+            "amount": 5,
+            "unit": "ml",
+            "name": "esencia de fresa"
+        },
+        {
+            "amount": 300,
+            "unit": "ml",
+            "name": "aceite"
+        },
+        {
+            "amount": 60,
+            "unit": "g",
+            "name": "mermelada de fresa"
+        },
+        {
+            "amount": 40,
+            "unit": "g",
+            "name": "azúcar glass"
+        },
+        {
+            "amount": 20,
+            "unit": "g",
+            "name": "chispas de chocolate"
+        },
+        {
+            "amount": 1,
+            "unit": "pz",
+            "name": "huevo"
+        }
+    ],
+    "Dona de Chocolate Rellena de Crema de Chocolate": [
+        {
+            "amount": 250,
+            "unit": "g",
+            "name": "harina"
+        },
+        {
+            "amount": 40,
+            "unit": "g",
+            "name": "cacao en polvo"
+        },
+        {
+            "amount": 10,
+            "unit": "g",
+            "name": "polvo para hornear"
+        },
+        {
+            "amount": 2,
+            "unit": "g",
+            "name": "bicarbonato de sodio"
+        },
+        {
+            "amount": 2,
+            "unit": "g",
+            "name": "sal"
+        },
+        {
+            "amount": 80,
+            "unit": "g",
+            "name": "azúcar"
+        },
+        {
+            "amount": 120,
+            "unit": "ml",
+            "name": "leche"
+        },
+        {
+            "amount": 40,
+            "unit": "g",
+            "name": "mantequilla"
+        },
+        {
+            "amount": 300,
+            "unit": "ml",
+            "name": "aceite"
+        },
+        {
+            "amount": 80,
+            "unit": "ml",
+            "name": "media crema"
+        },
+        {
+            "amount": 50,
+            "unit": "g",
+            "name": "chocolate"
+        },
+        {
+            "amount": 1,
+            "unit": "pz",
+            "name": "huevo"
+        }
+    ],
+    "Dona de Canela Azucarada con Relleno de Cajeta": [
+        {
+            "amount": 250,
+            "unit": "g",
+            "name": "harina"
+        },
+        {
+            "amount": 10,
+            "unit": "g",
+            "name": "polvo para hornear"
+        },
+        {
+            "amount": 2,
+            "unit": "g",
+            "name": "bicarbonato de sodio"
+        },
+        {
+            "amount": 2,
+            "unit": "g",
+            "name": "sal"
+        },
+        {
+            "amount": 110,
+            "unit": "g",
+            "name": "azúcar"
+        },
+        {
+            "amount": 120,
+            "unit": "ml",
+            "name": "leche"
+        },
+        {
+            "amount": 40,
+            "unit": "g",
+            "name": "mantequilla"
+        },
+        {
+            "amount": 300,
+            "unit": "ml",
+            "name": "aceite"
+        },
+        {
+            "amount": 10,
+            "unit": "g",
+            "name": "canela en polvo"
+        },
+        {
+            "amount": 60,
+            "unit": "g",
+            "name": "cajeta"
+        },
+        {
+            "amount": 1,
+            "unit": "pz",
+            "name": "huevo"
+        }
+    ],
+    "Dona de Oreo Decorada con Relleno de Crema": [
+        {
+            "amount": 250,
+            "unit": "g",
+            "name": "harina"
+        },
+        {
+            "amount": 30,
+            "unit": "g",
+            "name": "cacao en polvo"
+        },
+        {
+            "amount": 10,
+            "unit": "g",
+            "name": "polvo para hornear"
+        },
+        {
+            "amount": 2,
+            "unit": "g",
+            "name": "bicarbonato de sodio"
+        },
+        {
+            "amount": 2,
+            "unit": "g",
+            "name": "sal"
+        },
+        {
+            "amount": 80,
+            "unit": "g",
+            "name": "azúcar"
+        },
+        {
+            "amount": 120,
+            "unit": "ml",
+            "name": "leche"
+        },
+        {
+            "amount": 40,
+            "unit": "g",
+            "name": "mantequilla"
+        },
+        {
+            "amount": 300,
+            "unit": "ml",
+            "name": "aceite"
+        },
+        {
+            "amount": 100,
+            "unit": "ml",
+            "name": "media crema"
+        },
+        {
+            "amount": 40,
+            "unit": "g",
+            "name": "azúcar glass"
+        },
+        {
+            "amount": 50,
+            "unit": "g",
+            "name": "galleta Oreo"
+        },
+        {
+            "amount": 1,
+            "unit": "pz",
+            "name": "huevo"
+        }
+    ],
+    "Dona de Limón Glaseada con Relleno de Limón": [
+        {
+            "amount": 250,
+            "unit": "g",
+            "name": "harina"
+        },
+        {
+            "amount": 10,
+            "unit": "g",
+            "name": "polvo para hornear"
+        },
+        {
+            "amount": 2,
+            "unit": "g",
+            "name": "bicarbonato de sodio"
+        },
+        {
+            "amount": 2,
+            "unit": "g",
+            "name": "sal"
+        },
+        {
+            "amount": 80,
+            "unit": "g",
+            "name": "azúcar"
+        },
+        {
+            "amount": 120,
+            "unit": "ml",
+            "name": "leche"
+        },
+        {
+            "amount": 40,
+            "unit": "g",
+            "name": "mantequilla"
+        },
+        {
+            "amount": 300,
+            "unit": "ml",
+            "name": "aceite"
+        },
+        {
+            "amount": 60,
+            "unit": "g",
+            "name": "limón"
+        },
+        {
+            "amount": 50,
+            "unit": "g",
+            "name": "azúcar glass"
+        },
+        {
+            "amount": 80,
+            "unit": "ml",
+            "name": "crema de leche"
+        },
+        {
+            "amount": 1,
+            "unit": "pz",
+            "name": "huevo"
+        }
+    ],
+    "Dona de Cajeta Rellena de Cajeta": [
+        {
+            "amount": 250,
+            "unit": "g",
+            "name": "harina"
+        },
+        {
+            "amount": 10,
+            "unit": "g",
+            "name": "polvo para hornear"
+        },
+        {
+            "amount": 2,
+            "unit": "g",
+            "name": "bicarbonato de sodio"
+        },
+        {
+            "amount": 2,
+            "unit": "g",
+            "name": "sal"
+        },
+        {
+            "amount": 80,
+            "unit": "g",
+            "name": "azúcar"
+        },
+        {
+            "amount": 120,
+            "unit": "ml",
+            "name": "leche"
+        },
+        {
+            "amount": 40,
+            "unit": "g",
+            "name": "mantequilla"
+        },
+        {
+            "amount": 300,
+            "unit": "ml",
+            "name": "aceite"
+        },
+        {
+            "amount": 80,
+            "unit": "g",
+            "name": "cajeta"
+        },
+        {
+            "amount": 5,
+            "unit": "g",
+            "name": "canela en polvo"
+        },
+        {
+            "amount": 1,
+            "unit": "pz",
+            "name": "huevo"
+        }
+    ],
+    "Dona de Coco Decorada con Relleno de Coco": [
+        {
+            "amount": 250,
+            "unit": "g",
+            "name": "harina"
+        },
+        {
+            "amount": 10,
+            "unit": "g",
+            "name": "polvo para hornear"
+        },
+        {
+            "amount": 2,
+            "unit": "g",
+            "name": "bicarbonato de sodio"
+        },
+        {
+            "amount": 2,
+            "unit": "g",
+            "name": "sal"
+        },
+        {
+            "amount": 80,
+            "unit": "g",
+            "name": "azúcar"
+        },
+        {
+            "amount": 120,
+            "unit": "ml",
+            "name": "leche"
+        },
+        {
+            "amount": 40,
+            "unit": "g",
+            "name": "mantequilla"
+        },
+        {
+            "amount": 300,
+            "unit": "ml",
+            "name": "aceite"
+        },
+        {
+            "amount": 60,
+            "unit": "g",
+            "name": "coco rallado"
+        },
+        {
+            "amount": 1,
+            "unit": "pz",
+            "name": "huevo"
+        }
+    ],
+    "Dona Red Velvet Decorada con Relleno de Queso Crema": [
+        {
+            "amount": 250,
+            "unit": "g",
+            "name": "harina Red Velvet"
+        },
+        {
+            "amount": 10,
+            "unit": "g",
+            "name": "polvo para hornear"
+        },
+        {
+            "amount": 2,
+            "unit": "g",
+            "name": "bicarbonato de sodio"
+        },
+        {
+            "amount": 2,
+            "unit": "g",
+            "name": "sal"
+        },
+        {
+            "amount": 80,
+            "unit": "g",
+            "name": "azúcar"
+        },
+        {
+            "amount": 120,
+            "unit": "ml",
+            "name": "leche"
+        },
+        {
+            "amount": 40,
+            "unit": "g",
+            "name": "mantequilla"
+        },
+        {
+            "amount": 300,
+            "unit": "ml",
+            "name": "aceite"
+        },
+        {
+            "amount": 100,
+            "unit": "g",
+            "name": "queso crema"
+        },
+        {
+            "amount": 30,
+            "unit": "g",
+            "name": "azúcar glass"
+        },
+        {
+            "amount": 40,
+            "unit": "g",
+            "name": "chocolate blanco"
+        },
+        {
+            "amount": 1,
+            "unit": "pz",
+            "name": "huevo"
+        }
+    ],
+    "Galleta de Chocolate Decorada": [
+        {
+            "amount": 200,
+            "unit": "g",
+            "name": "harina"
+        },
+        {
+            "amount": 30,
+            "unit": "g",
+            "name": "cacao en polvo"
+        },
+        {
+            "amount": 8,
+            "unit": "g",
+            "name": "polvo para hornear"
+        },
+        {
+            "amount": 1,
+            "unit": "g",
+            "name": "sal"
+        },
+        {
+            "amount": 60,
+            "unit": "g",
+            "name": "azúcar"
+        },
+        {
+            "amount": 60,
+            "unit": "ml",
+            "name": "leche"
+        },
+        {
+            "amount": 50,
+            "unit": "g",
+            "name": "mantequilla"
+        },
+        {
+            "amount": 30,
+            "unit": "g",
+            "name": "chocolate"
+        },
+        {
+            "amount": 20,
+            "unit": "g",
+            "name": "chispas de chocolate"
+        },
+        {
+            "amount": 15,
+            "unit": "ml",
+            "name": "cobertura de chocolate"
+        },
+        {
+            "amount": 1,
+            "unit": "pz",
+            "name": "huevo"
+        }
+    ],
+    "Galleta de Vainilla con Flor": [
+        {
+            "amount": 200,
+            "unit": "g",
+            "name": "harina"
+        },
+        {
+            "amount": 8,
+            "unit": "g",
+            "name": "polvo para hornear"
+        },
+        {
+            "amount": 1,
+            "unit": "g",
+            "name": "sal"
+        },
+        {
+            "amount": 60,
+            "unit": "g",
+            "name": "azúcar"
+        },
+        {
+            "amount": 60,
+            "unit": "ml",
+            "name": "leche"
+        },
+        {
+            "amount": 50,
+            "unit": "g",
+            "name": "mantequilla"
+        },
+        {
+            "amount": 10,
+            "unit": "ml",
+            "name": "vainilla"
+        },
+        {
+            "amount": 30,
+            "unit": "ml",
+            "name": "aceite en spray"
+        },
+        {
+            "amount": 20,
+            "unit": "g",
+            "name": "azúcar glass"
+        },
+        {
+            "amount": 1,
+            "unit": "pz",
+            "name": "huevo"
+        }
+    ],
+    "Galleta de Mantequilla": [
+        {
+            "amount": 200,
+            "unit": "g",
+            "name": "harina"
+        },
+        {
+            "amount": 8,
+            "unit": "g",
+            "name": "polvo para hornear"
+        },
+        {
+            "amount": 1,
+            "unit": "g",
+            "name": "sal"
+        },
+        {
+            "amount": 60,
+            "unit": "g",
+            "name": "azúcar"
+        },
+        {
+            "amount": 60,
+            "unit": "ml",
+            "name": "leche"
+        },
+        {
+            "amount": 80,
+            "unit": "g",
+            "name": "mantequilla"
+        },
+        {
+            "amount": 30,
+            "unit": "ml",
+            "name": "aceite en spray"
+        },
+        {
+            "amount": 30,
+            "unit": "g",
+            "name": "mermelada de fresa"
+        },
+        {
+            "amount": 1,
+            "unit": "pz",
+            "name": "huevo"
+        }
+    ],
+    "Galleta Clásica con Chispas": [
+        {
+            "amount": 200,
+            "unit": "g",
+            "name": "harina"
+        },
+        {
+            "amount": 8,
+            "unit": "g",
+            "name": "polvo para hornear"
+        },
+        {
+            "amount": 1,
+            "unit": "g",
+            "name": "sal"
+        },
+        {
+            "amount": 60,
+            "unit": "g",
+            "name": "azúcar"
+        },
+        {
+            "amount": 60,
+            "unit": "ml",
+            "name": "leche"
+        },
+        {
+            "amount": 50,
+            "unit": "g",
+            "name": "mantequilla"
+        },
+        {
+            "amount": 30,
+            "unit": "g",
+            "name": "chocolate"
+        },
+        {
+            "amount": 30,
+            "unit": "g",
+            "name": "chispas de chocolate"
+        },
+        {
+            "amount": 20,
+            "unit": "g",
+            "name": "azúcar morena"
+        },
+        {
+            "amount": 1,
+            "unit": "pz",
+            "name": "huevo"
+        }
+    ],
+    "Galleta Red Velvet": [
+        {
+            "amount": 200,
+            "unit": "g",
+            "name": "harina Red Velvet"
+        },
+        {
+            "amount": 8,
+            "unit": "g",
+            "name": "polvo para hornear"
+        },
+        {
+            "amount": 1,
+            "unit": "g",
+            "name": "sal"
+        },
+        {
+            "amount": 60,
+            "unit": "g",
+            "name": "azúcar"
+        },
+        {
+            "amount": 60,
+            "unit": "ml",
+            "name": "leche"
+        },
+        {
+            "amount": 50,
+            "unit": "g",
+            "name": "mantequilla"
+        },
+        {
+            "amount": 5,
+            "unit": "ml",
+            "name": "esencia de fresa"
+        },
+        {
+            "amount": 50,
+            "unit": "g",
+            "name": "queso crema"
+        },
+        {
+            "amount": 15,
+            "unit": "g",
+            "name": "sprinkles"
+        },
+        {
+            "amount": 1,
+            "unit": "pz",
+            "name": "huevo"
+        }
+    ],
+    "Galleta de Limón": [
+        {
+            "amount": 200,
+            "unit": "g",
+            "name": "harina"
+        },
+        {
+            "amount": 8,
+            "unit": "g",
+            "name": "polvo para hornear"
+        },
+        {
+            "amount": 1,
+            "unit": "g",
+            "name": "sal"
+        },
+        {
+            "amount": 60,
+            "unit": "g",
+            "name": "azúcar"
+        },
+        {
+            "amount": 60,
+            "unit": "ml",
+            "name": "leche"
+        },
+        {
+            "amount": 50,
+            "unit": "g",
+            "name": "mantequilla"
+        },
+        {
+            "amount": 40,
+            "unit": "g",
+            "name": "limón"
+        },
+        {
+            "amount": 25,
+            "unit": "g",
+            "name": "azúcar glass"
+        },
+        {
+            "amount": 1,
+            "unit": "pz",
+            "name": "huevo"
+        }
+    ],
+    "Galleta de Avena": [
+        {
+            "amount": 120,
+            "unit": "g",
+            "name": "harina"
+        },
+        {
+            "amount": 100,
+            "unit": "g",
+            "name": "avena"
+        },
+        {
+            "amount": 8,
+            "unit": "g",
+            "name": "polvo para hornear"
+        },
+        {
+            "amount": 1,
+            "unit": "g",
+            "name": "sal"
+        },
+        {
+            "amount": 50,
+            "unit": "g",
+            "name": "azúcar"
+        },
+        {
+            "amount": 60,
+            "unit": "ml",
+            "name": "leche"
+        },
+        {
+            "amount": 50,
+            "unit": "g",
+            "name": "mantequilla"
+        },
+        {
+            "amount": 20,
+            "unit": "ml",
+            "name": "aceite de coco"
+        },
+        {
+            "amount": 1,
+            "unit": "pz",
+            "name": "huevo"
+        }
+    ],
+    "Galleta de Coco Decorada": [
+        {
+            "amount": 200,
+            "unit": "g",
+            "name": "harina"
+        },
+        {
+            "amount": 8,
+            "unit": "g",
+            "name": "polvo para hornear"
+        },
+        {
+            "amount": 1,
+            "unit": "g",
+            "name": "sal"
+        },
+        {
+            "amount": 60,
+            "unit": "g",
+            "name": "azúcar"
+        },
+        {
+            "amount": 60,
+            "unit": "ml",
+            "name": "leche"
+        },
+        {
+            "amount": 50,
+            "unit": "g",
+            "name": "mantequilla"
+        },
+        {
+            "amount": 50,
+            "unit": "g",
+            "name": "coco rallado"
+        },
+        {
+            "amount": 10,
+            "unit": "ml",
+            "name": "vainilla"
+        },
+        {
+            "amount": 1,
+            "unit": "pz",
+            "name": "huevo"
+        }
+    ],
+    "Galleta de Canela": [
+        {
+            "amount": 200,
+            "unit": "g",
+            "name": "harina"
+        },
+        {
+            "amount": 8,
+            "unit": "g",
+            "name": "polvo para hornear"
+        },
+        {
+            "amount": 1,
+            "unit": "g",
+            "name": "sal"
+        },
+        {
+            "amount": 70,
+            "unit": "g",
+            "name": "azúcar"
+        },
+        {
+            "amount": 60,
+            "unit": "ml",
+            "name": "leche"
+        },
+        {
+            "amount": 50,
+            "unit": "g",
+            "name": "mantequilla"
+        },
+        {
+            "amount": 15,
+            "unit": "g",
+            "name": "canela en polvo"
+        },
+        {
+            "amount": 20,
+            "unit": "g",
+            "name": "azúcar glass"
+        },
+        {
+            "amount": 1,
+            "unit": "pz",
+            "name": "huevo"
+        }
+    ],
+    "Galleta de Fresa Decorada": [
+        {
+            "amount": 200,
+            "unit": "g",
+            "name": "harina"
+        },
+        {
+            "amount": 8,
+            "unit": "g",
+            "name": "polvo para hornear"
+        },
+        {
+            "amount": 1,
+            "unit": "g",
+            "name": "sal"
+        },
+        {
+            "amount": 60,
+            "unit": "g",
+            "name": "azúcar"
+        },
+        {
+            "amount": 60,
+            "unit": "ml",
+            "name": "leche"
+        },
+        {
+            "amount": 50,
+            "unit": "g",
+            "name": "mantequilla"
+        },
+        {
+            "amount": 60,
+            "unit": "g",
+            "name": "mermelada de fresa"
+        },
+        {
+            "amount": 15,
+            "unit": "ml",
+            "name": "líquido de fresa"
+        },
+        {
+            "amount": 20,
+            "unit": "g",
+            "name": "chispas de chocolate"
+        },
+        {
+            "amount": 1,
+            "unit": "pz",
+            "name": "huevo"
+        }
+    ],
+    "Cupcake de Vainilla con Relleno de Fresa": [
+        {
+            "amount": 40,
+            "unit": "g",
+            "name": "harina"
+        },
+        {
+            "amount": 2,
+            "unit": "g",
+            "name": "polvo para hornear"
+        },
+        {
+            "amount": 15,
+            "unit": "g",
+            "name": "azúcar"
+        },
+        {
+            "amount": 30,
+            "unit": "ml",
+            "name": "leche"
+        },
+        {
+            "amount": 10,
+            "unit": "g",
+            "name": "mantequilla"
+        },
+        {
+            "amount": 3,
+            "unit": "ml",
+            "name": "vainilla"
+        },
+        {
+            "amount": 30,
+            "unit": "g",
+            "name": "mermelada de fresa"
+        },
+        {
+            "amount": 10,
+            "unit": "g",
+            "name": "perlas decorativas"
+        }
+    ],
+    "Cupcake de Chocolate con Relleno de Chocolate": [
+        {
+            "amount": 40,
+            "unit": "g",
+            "name": "harina"
+        },
+        {
+            "amount": 8,
+            "unit": "g",
+            "name": "cacao en polvo"
+        },
+        {
+            "amount": 2,
+            "unit": "g",
+            "name": "polvo para hornear"
+        },
+        {
+            "amount": 15,
+            "unit": "g",
+            "name": "azúcar"
+        },
+        {
+            "amount": 30,
+            "unit": "ml",
+            "name": "leche"
+        },
+        {
+            "amount": 10,
+            "unit": "g",
+            "name": "mantequilla"
+        },
+        {
+            "amount": 10,
+            "unit": "g",
+            "name": "chocolate"
+        },
+        {
+            "amount": 15,
+            "unit": "g",
+            "name": "chispas de chocolate"
+        },
+        {
+            "amount": 5,
+            "unit": "ml",
+            "name": "chocolate líquido"
+        }
+    ],
+    "Cupcake Red Velvet con Relleno de Queso Crema": [
+        {
+            "amount": 40,
+            "unit": "g",
+            "name": "harina Red Velvet"
+        },
+        {
+            "amount": 2,
+            "unit": "g",
+            "name": "polvo para hornear"
+        },
+        {
+            "amount": 15,
+            "unit": "g",
+            "name": "azúcar"
+        },
+        {
+            "amount": 30,
+            "unit": "ml",
+            "name": "leche"
+        },
+        {
+            "amount": 10,
+            "unit": "g",
+            "name": "mantequilla"
+        },
+        {
+            "amount": 20,
+            "unit": "g",
+            "name": "queso crema"
+        },
+        {
+            "amount": 10,
+            "unit": "g",
+            "name": "sprinkles"
+        }
+    ],
+    "Cupcake de Limón con Relleno de Limón": [
+        {
+            "amount": 40,
+            "unit": "g",
+            "name": "harina"
+        },
+        {
+            "amount": 2,
+            "unit": "g",
+            "name": "polvo para hornear"
+        },
+        {
+            "amount": 15,
+            "unit": "g",
+            "name": "azúcar"
+        },
+        {
+            "amount": 30,
+            "unit": "ml",
+            "name": "leche"
+        },
+        {
+            "amount": 10,
+            "unit": "g",
+            "name": "mantequilla"
+        },
+        {
+            "amount": 15,
+            "unit": "g",
+            "name": "limón"
+        },
+        {
+            "amount": 10,
+            "unit": "g",
+            "name": "merengue"
+        }
+    ],
+    "Cupcake de Fresa con Relleno de Fresa": [
+        {
+            "amount": 40,
+            "unit": "g",
+            "name": "harina"
+        },
+        {
+            "amount": 2,
+            "unit": "g",
+            "name": "polvo para hornear"
+        },
+        {
+            "amount": 15,
+            "unit": "g",
+            "name": "azúcar"
+        },
+        {
+            "amount": 30,
+            "unit": "ml",
+            "name": "leche"
+        },
+        {
+            "amount": 10,
+            "unit": "g",
+            "name": "mantequilla"
+        },
+        {
+            "amount": 2,
+            "unit": "ml",
+            "name": "esencia de fresa"
+        },
+        {
+            "amount": 20,
+            "unit": "g",
+            "name": "mermelada de fresa"
+        },
+        {
+            "amount": 10,
+            "unit": "g",
+            "name": "fresas naturales"
+        },
+        {
+            "amount": 1,
+            "unit": "pz",
+            "name": "huevo"
+        }
+    ],
+    "Cupcake de Vainilla (Unicornio) con Relleno de Cajeta": [
+        {
+            "amount": 40,
+            "unit": "g",
+            "name": "harina"
+        },
+        {
+            "amount": 2,
+            "unit": "g",
+            "name": "polvo para hornear"
+        },
+        {
+            "amount": 15,
+            "unit": "g",
+            "name": "azúcar"
+        },
+        {
+            "amount": 30,
+            "unit": "ml",
+            "name": "leche"
+        },
+        {
+            "amount": 10,
+            "unit": "g",
+            "name": "mantequilla"
+        },
+        {
+            "amount": 3,
+            "unit": "ml",
+            "name": "vainilla"
+        },
+        {
+            "amount": 20,
+            "unit": "g",
+            "name": "cajeta"
+        },
+        {
+            "amount": 5,
+            "unit": "g",
+            "name": "fondant comestible"
+        },
+        {
+            "amount": 10,
+            "unit": "g",
+            "name": "azúcar glass"
+        },
+        {
+            "amount": 1,
+            "unit": "pz",
+            "name": "huevo"
+        }
+    ],
+    "Cupcake de Chocolate (Cumpleaños) con Relleno de Queso Crema": [
+        {
+            "amount": 40,
+            "unit": "g",
+            "name": "harina"
+        },
+        {
+            "amount": 8,
+            "unit": "g",
+            "name": "cacao en polvo"
+        },
+        {
+            "amount": 2,
+            "unit": "g",
+            "name": "polvo para hornear"
+        },
+        {
+            "amount": 15,
+            "unit": "g",
+            "name": "azúcar"
+        },
+        {
+            "amount": 30,
+            "unit": "ml",
+            "name": "leche"
+        },
+        {
+            "amount": 10,
+            "unit": "g",
+            "name": "mantequilla"
+        },
+        {
+            "amount": 20,
+            "unit": "g",
+            "name": "queso crema"
+        },
+        {
+            "amount": 10,
+            "unit": "g",
+            "name": "confeti comestible"
+        },
+        {
+            "amount": 1,
+            "unit": "pz",
+            "name": "huevo"
+        }
+    ],
+    "Cupcake de Zanahoria Rústico": [
+        {
+            "amount": 40,
+            "unit": "g",
+            "name": "harina"
+        },
+        {
+            "amount": 2,
+            "unit": "g",
+            "name": "polvo para hornear"
+        },
+        {
+            "amount": 15,
+            "unit": "g",
+            "name": "azúcar"
+        },
+        {
+            "amount": 25,
+            "unit": "ml",
+            "name": "leche"
+        },
+        {
+            "amount": 10,
+            "unit": "g",
+            "name": "mantequilla"
+        },
+        {
+            "amount": 30,
+            "unit": "g",
+            "name": "zanahoria rallada"
+        },
+        {
+            "amount": 2,
+            "unit": "g",
+            "name": "canela en polvo"
+        },
+        {
+            "amount": 15,
+            "unit": "g",
+            "name": "nueces"
+        },
+        {
+            "amount": 1,
+            "unit": "pz",
+            "name": "huevo"
+        }
+    ],
+    "Cupcake de Coco Tropical": [
+        {
+            "amount": 40,
+            "unit": "g",
+            "name": "harina"
+        },
+        {
+            "amount": 2,
+            "unit": "g",
+            "name": "polvo para hornear"
+        },
+        {
+            "amount": 15,
+            "unit": "g",
+            "name": "azúcar"
+        },
+        {
+            "amount": 30,
+            "unit": "ml",
+            "name": "leche"
+        },
+        {
+            "amount": 10,
+            "unit": "g",
+            "name": "mantequilla"
+        },
+        {
+            "amount": 20,
+            "unit": "g",
+            "name": "coco rallado"
+        },
+        {
+            "amount": 15,
+            "unit": "g",
+            "name": "coco rallado extra para decorar"
+        },
+        {
+            "amount": 1,
+            "unit": "pz",
+            "name": "huevo"
+        }
+    ],
+    "Cupcake de Oreo Decorado": [
+        {
+            "amount": 40,
+            "unit": "g",
+            "name": "harina"
+        },
+        {
+            "amount": 6,
+            "unit": "g",
+            "name": "cacao en polvo"
+        },
+        {
+            "amount": 2,
+            "unit": "g",
+            "name": "polvo para hornear"
+        },
+        {
+            "amount": 15,
+            "unit": "g",
+            "name": "azúcar"
+        },
+        {
+            "amount": 30,
+            "unit": "ml",
+            "name": "leche"
+        },
+        {
+            "amount": 10,
+            "unit": "g",
+            "name": "mantequilla"
+        },
+        {
+            "amount": 20,
+            "unit": "g",
+            "name": "galleta Oreo"
+        },
+        {
+            "amount": 1,
+            "unit": "pz",
+            "name": "huevo"
+        }
+    ]
+}
